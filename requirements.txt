@@ -1,0 +1,4 @@
+pypdf
+chromadb
+google-genai
+python-dotenv
